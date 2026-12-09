@@ -1,0 +1,206 @@
+{
+ "name": "aether-paper",
+ "selector": ":root[data-theme=\"light\"]",
+ "source": "warm paper and ink derived for Aether; every accent and mark re-derived at its Aether hue so colours mean the same thing in both themes",
+ "tokens": {
+  "bg": "#FAF6EE",
+  "surface": "#F3ECDF",
+  "raised": "#EBE2D0",
+  "border": "#DCD0B8",
+  "text": "#1C1810",
+  "secondary": "#3A3324",
+  "label": "#6A5F49",
+  "meta": "#585030",
+  "caution": "#B3261E",
+  "note": "#0C627F",
+  "on-fill": "#12100C",
+  "on-fill-hi": "#ffffff"
+ },
+ "neon": [
+  "caution",
+  "note"
+ ],
+ "grounds": [
+  "bg",
+  "surface",
+  "raised"
+ ],
+ "text": [
+  "text",
+  "secondary",
+  "label",
+  "meta",
+  "caution",
+  "note"
+ ],
+ "marks": [
+  {
+   "name": "accent",
+   "group": "ui",
+   "use": "Links, headings",
+   "hue_of": "#F5A623",
+   "lightness": 0.42
+  },
+  {
+   "name": "focus",
+   "group": "ui",
+   "use": "Questions, focus ring",
+   "hue_of": "#5BC8E8",
+   "lightness": 0.45
+  },
+  {
+   "name": "lean-0",
+   "group": "lean",
+   "use": "No outside check",
+   "derive": [
+    345,
+    10
+   ],
+   "chroma": 0.17,
+   "lightness": 0.42
+  },
+  {
+   "name": "lean-1",
+   "group": "lean",
+   "use": "Leans to the City",
+   "derive": [
+    290,
+    315
+   ],
+   "chroma": 0.12,
+   "lightness": 0.5
+  },
+  {
+   "name": "lean-2",
+   "group": "lean",
+   "use": "Even",
+   "derive": [
+    240,
+    260
+   ],
+   "chroma": 0.004,
+   "lightness": 0.4
+  },
+  {
+   "name": "lean-3",
+   "group": "lean",
+   "use": "Leans to residents",
+   "derive": [
+    170,
+    185
+   ],
+   "chroma": 0.12,
+   "lightness": 0.5
+  },
+  {
+   "name": "lean-4",
+   "group": "lean",
+   "use": "Firm protection",
+   "derive": [
+    118,
+    132
+   ],
+   "chroma": 0.17,
+   "lightness": 0.42
+  },
+  {
+   "name": "fill-0",
+   "group": "fill",
+   "use": "Bar fill: No outside check (light step)",
+   "derive": [
+    345,
+    10
+   ],
+   "chroma": 0.15,
+   "lightness": 0.86,
+   "min_contrast": 3,
+   "ink": "on-fill"
+  },
+  {
+   "name": "fill-1",
+   "group": "fill",
+   "use": "Bar fill: Leans to the City (dark step)",
+   "derive": [
+    290,
+    315
+   ],
+   "chroma": 0.15,
+   "lightness": 0.32,
+   "min_contrast": 3,
+   "ink": "bg"
+  },
+  {
+   "name": "fill-2",
+   "group": "fill",
+   "use": "Bar fill: Even (light step)",
+   "derive": [
+    240,
+    260
+   ],
+   "chroma": 0.004,
+   "lightness": 0.86,
+   "min_contrast": 3,
+   "ink": "on-fill"
+  },
+  {
+   "name": "fill-3",
+   "group": "fill",
+   "use": "Bar fill: Leans to residents (dark step)",
+   "derive": [
+    170,
+    185
+   ],
+   "chroma": 0.15,
+   "lightness": 0.32,
+   "min_contrast": 3,
+   "ink": "bg"
+  },
+  {
+   "name": "fill-4",
+   "group": "fill",
+   "use": "Bar fill: Firm protection (light step)",
+   "derive": [
+    118,
+    132
+   ],
+   "chroma": 0.15,
+   "lightness": 0.86,
+   "min_contrast": 3,
+   "ink": "on-fill"
+  },
+  {
+   "name": "meter",
+   "group": "meter",
+   "use": "Reading-level and fog meters",
+   "hue_of": "#76baff",
+   "lightness": 0.62
+  }
+ ],
+ "cues": {
+  "lean": "shape, position and label (square, diamond, circle; filled or hollow; left or right of the centre line); the City side is magenta and violet, the residents side teal and green",
+  "fill": "shape, position and label (square, diamond, circle; filled or hollow; left or right of the centre line); the City side is magenta and violet, the residents side teal and green"
+ },
+ "min_text": 4.5,
+ "min_mark_delta": 20,
+ "min_cvd_delta": 10,
+ "print": true,
+ "adjacent": [
+  [
+   "fill-0",
+   "fill-1"
+  ],
+  [
+   "fill-1",
+   "fill-2"
+  ],
+  [
+   "fill-2",
+   "fill-3"
+  ],
+  [
+   "fill-3",
+   "fill-4"
+  ]
+ ],
+ "min_adjacent": 3
+}

@@ -1,0 +1,192 @@
+{
+ "name": "aether",
+ "source": "car-piggy themes/piggy.tokens.json aether theme (the palette the rootedloosely look is derived from); tokens from internal/site/web/piggy/tokens.css",
+ "tokens": {
+  "bg": "#12100C",
+  "surface": "#1C1810",
+  "raised": "#2A2416",
+  "border": "#3A3220",
+  "text": "#F7F0E6",
+  "secondary": "#b7b2aa",
+  "label": "#B5A585",
+  "meta": "#998c70",
+  "accent": "#F5A623",
+  "focus": "#5BC8E8",
+  "note": "#ffda6e",
+  "caution": "#F2635F",
+  "on-fill-hi": "#ffffff"
+ },
+ "neon": [
+  "accent",
+  "focus",
+  "caution"
+ ],
+ "grounds": [
+  "bg",
+  "surface",
+  "raised"
+ ],
+ "text": [
+  "text",
+  "secondary",
+  "label",
+  "meta",
+  "accent",
+  "focus",
+  "note",
+  "caution"
+ ],
+ "marks": [
+  {
+   "name": "lean-0",
+   "group": "lean",
+   "use": "No outside check",
+   "derive": [
+    345,
+    10
+   ]
+  },
+  {
+   "name": "lean-1",
+   "group": "lean",
+   "use": "Leans to the City",
+   "derive": [
+    290,
+    315
+   ],
+   "chroma": 0.12,
+   "lightness": 0.78
+  },
+  {
+   "name": "lean-2",
+   "group": "lean",
+   "use": "Even",
+   "derive": [
+    240,
+    260
+   ],
+   "chroma": 0.004,
+   "lightness": 0.6
+  },
+  {
+   "name": "lean-3",
+   "group": "lean",
+   "use": "Leans to residents",
+   "derive": [
+    170,
+    185
+   ],
+   "chroma": 0.12,
+   "lightness": 0.8
+  },
+  {
+   "name": "lean-4",
+   "group": "lean",
+   "use": "Firm protection",
+   "derive": [
+    118,
+    132
+   ]
+  },
+  {
+   "name": "fill-0",
+   "group": "fill",
+   "use": "Bar fill: No outside check (light step)",
+   "derive": [
+    345,
+    10
+   ],
+   "chroma": 0.12,
+   "lightness": 0.85,
+   "min_contrast": 3,
+   "ink": "bg"
+  },
+  {
+   "name": "fill-1",
+   "group": "fill",
+   "use": "Bar fill: Leans to the City (dark step)",
+   "derive": [
+    290,
+    315
+   ],
+   "chroma": 0.12,
+   "lightness": 0.45,
+   "min_contrast": 3,
+   "ink": "on-fill-hi"
+  },
+  {
+   "name": "fill-2",
+   "group": "fill",
+   "use": "Bar fill: Even (light step)",
+   "derive": [
+    240,
+    260
+   ],
+   "chroma": 0.004,
+   "lightness": 0.85,
+   "min_contrast": 3,
+   "ink": "bg"
+  },
+  {
+   "name": "fill-3",
+   "group": "fill",
+   "use": "Bar fill: Leans to residents (dark step)",
+   "derive": [
+    170,
+    185
+   ],
+   "chroma": 0.12,
+   "lightness": 0.45,
+   "min_contrast": 3,
+   "ink": "on-fill-hi"
+  },
+  {
+   "name": "fill-4",
+   "group": "fill",
+   "use": "Bar fill: Firm protection (light step)",
+   "derive": [
+    118,
+    132
+   ],
+   "chroma": 0.12,
+   "lightness": 0.85,
+   "min_contrast": 3,
+   "ink": "bg"
+  },
+  {
+   "name": "meter",
+   "group": "meter",
+   "use": "Reading-level and fog meters",
+   "derive": [
+    250,
+    300
+   ]
+  }
+ ],
+ "min_text": 4.5,
+ "min_mark_delta": 20,
+ "min_cvd_delta": 10,
+ "cues": {
+  "lean": "shape, position and label (square, diamond, circle; filled or hollow; left or right of the centre line); the City side is magenta and violet, the residents side teal and green",
+  "fill": "shape, position and label (square, diamond, circle; filled or hollow; left or right of the centre line); the City side is magenta and violet, the residents side teal and green"
+ },
+ "adjacent": [
+  [
+   "fill-0",
+   "fill-1"
+  ],
+  [
+   "fill-1",
+   "fill-2"
+  ],
+  [
+   "fill-2",
+   "fill-3"
+  ],
+  [
+   "fill-3",
+   "fill-4"
+  ]
+ ],
+ "min_adjacent": 3
+}
